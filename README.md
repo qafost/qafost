@@ -11,6 +11,7 @@
 - 💻 Self-taught front-end developer who cares about clean, pixel-accurate UIs
 - 📚 Working with **HTML, CSS, JavaScript and Vue**, and now learning **React**
 - ⚡ Exploring **C++** to build a solid computer science foundation
+- 🔭 Currently: learning React, building e-commerce storefronts, and studying how compilers work
 - 🌍 I build real, usable apps, not just tutorials
 - 📩 Open to freelance projects, collaborations and code reviews
 
@@ -30,9 +31,20 @@
 |---|---|
 | [Portfolio](https://qafost.github.io/portfolio-mohammed/) · [code](https://github.com/qafost/portfolio-mohammed) | My personal portfolio website |
 | [E-commerce Jolt](https://qafost.github.io/E-commerce-Jolt/) · [code](https://github.com/qafost/E-commerce-Jolt) | An online store front end |
+| [Ibn Ayoub E-commerce](https://qafost.github.io/Ibn-Ayoub-E-commerce/) · [code](https://github.com/qafost/Ibn-Ayoub-E-commerce) | My first project: an e-commerce site |
+| [Eslam Okasha Maps](https://qafost.github.io/eslam-okasha-maps/) · [code](https://github.com/qafost/eslam-okasha-maps) | A JavaScript maps project |
+| [Compiler](https://github.com/qafost/compiler-nujz) | A compiler experiment written in C++ |
 | [Calculator](https://github.com/qafost/calculetor-somzz) | A modern-looking calculator (in progress) |
 
 👉 [See all my repositories](https://github.com/qafost?tab=repositories)
+
+---
+
+### 🎯 Goals
+
+- Grow into a **Full Stack Developer**
+- Get comfortable with React and ship more production-style apps
+- Go deeper into C++ and compiler design
 
 ---
 
